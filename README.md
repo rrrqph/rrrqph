@@ -1,42 +1,22 @@
-## Hello, I'm Michelle Raphael 💤
+ <h1>𝓜𝓲𝓬𝓱𝓮𝓵𝓵𝓮 𝓡𝓪𝓹𝓱𝓪𝓮𝓵</h1>
+<!-- <sub><i>AI Engineer & Data Scientist</i></sub> -->
 
-
-### About me
+<br><br>
 
 An undergraduate computer science student who is drawn to the quiet complexity behind how things work.
 
+<br>
 
+---
 
-#### Currently exploring
+<sub>TOOLS</sub> &nbsp;&nbsp;&nbsp;&nbsp; python, java, javascript, html, css, mysql, c, vs code, figma
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,c,vscode,figma" />
-</p>
+---
 
-#### Socials
+<sub>WORK</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 
-<a href="https://www.linkedin.com/in/michelleraphael/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-&nbsp;
-<a href="https://www.instagram.com/mchllrphl/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" height="40" />
-</a>
+---
 
+<sub>CONTACT</sub> &nbsp;&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/YOUR-LINKEDIN) &nbsp;&nbsp; [Instagram ↗](https://www.instagram.com/YOUR-INSTAGRAM)
 
-
-
-<!--
-**rrrqph/rrrqph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
