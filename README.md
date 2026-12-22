@@ -1,5 +1,5 @@
 <!-- Header -->
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Michelle Raphael — Artificial Intelligence, Data Scientist. An undergraduate computer science student who is drawn to the quiet complexity behind how things work." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Michelle Raphael. An undergraduate computer science student who is drawn to the quiet complexity behind how things work." width="100%"></picture></p>
 
 <br>
 
