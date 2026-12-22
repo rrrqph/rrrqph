@@ -5,11 +5,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-tools-dark.svg"><img src="assets/label-tools-light.svg" alt="Tools"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="python, java, javascript, html, css, mysql, c, vs code, figma"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-tools-dark.svg"><img src="assets/label-tools-light.svg" alt="Tools"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="python, java, javascript, html, css, mysql, c, vs code, figma"></picture><br><img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,c,vscode,figma&theme=dark" height="28" alt="tool logos"></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-work-dark.svg"><img src="assets/label-work-light.svg" alt="Work"></picture><a href="https://github.com/rrrqph/2Dto3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-2dto3d-dark.svg"><img src="assets/work-2dto3d-light.svg" alt="2Dto3D"></picture></a>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-next-dark.svg"><img src="assets/work-next-light.svg" alt="next project"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-work-dark.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-2dto3d-dark.svg"><img src="assets/work-2dto3d-light.svg" alt="2Dto3D"></picture></a>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-next-dark.svg"><img src="assets/work-next-light.svg" alt="next project"></picture></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
